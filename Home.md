@@ -12,6 +12,6 @@ Hey there! Welcome to the ShortLang wiki, your go-to place for info on the [Shor
 Ready to write some ShortLang code of your own? Here are a few links to help you get started.
 
 - Install and Setup your Environment
-  - Start here: [Official Installation Documentation](https://github.com/ShortLang/ShortLang/wiki/install)
-  - If you prefer to install from source, [read this first](https://github.com/ShortLang/ShortLang/wiki/install#install-from-source).
+  - Start here: [Official Installation Documentation](https://github.com/ShortLang/ShortLang/wiki/installation)
+  - If you prefer to install from source, [read this first](https://github.com/ShortLang/ShortLang/wiki/installation#installing-from-source).
   - If you are working with an IDE, check out our [syntax highlighting extension](https://github.com/ShortLang/) to make coding even easier!
