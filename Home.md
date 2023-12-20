@@ -5,7 +5,8 @@ Hey there! Welcome to the ShortLang wiki, your go-to place for info on the [Shor
 - [The Tour](https://github.com/ShortLang/ShortLang/wiki/tour) is the best place to start. It will help you familiarize yourself with the syntax of the language.
 
 - [Standard library documentation](https://github.com/ShortLang/ShortLang/wiki/std) to familiarize yourself with the standard library.
-- [See the examples](https://github.com/ShortLang/ShortLang/wiki/examples) for tips on using the language in practical settings.
+- [See the examples](https://github.com/ShortLang/ShortLang/tree/dev/src/examples) for tips on using the language in practical settings.
+- Join our [Discord server](https://discord.gg/WsYJBFB6B3) for more assistance with using ShortLang.
 
 ## Working with ShortLang
 
