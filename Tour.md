@@ -1,12 +1,10 @@
 Hey there! If you haven't already, be sure to check out the [Installation guide](https://github.com/ShortLang/ShortLang/wiki/installation) to set up your environment.
 
-## The Tour
+# The Tour
 
-The Tour is your ideal starting point to familiarize yourself with the ShortLang programming language's syntax. It guides you through the fundamentals, making it easier to dive into the world of ShortLang.
+The Tour is your ideal starting point to familiarize yourself with the ShortLang programming language. It guides you through the fundamentals, making it easier to dive into the world of ShortLang.
 
-### The Syntax
-
-ShortLang boasts a concise syntax, designed to be as short as possible. While it may initially seem confusing, it serves the language's primary purpose: writing code succinctly. Explore the [examples](https://github.com/ShortLang/ShortLang/tree/dev/src/examples) to deepen your understanding of ShortLang syntax.
+ShortLang boasts a concise syntax, designed to be as short as possible. While it may initially seem confusing, it serves the language's primary purpose: writing code succinctly. Explore the [examples](https://github.com/ShortLang/ShortLang/tree/dev/src/examples) to deepen your understanding.
 
 ## Datatypes
 
