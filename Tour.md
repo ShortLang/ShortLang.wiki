@@ -31,7 +31,7 @@ function arg1 arg2 arg3 ... = ...
 ```
 The syntax resembles variable declaration but includes the ability to pass arguments.
 
-## Multiline Functions
+### Multiline Functions
 Multiline functions follow a more familiar syntax with other languages. They are declared as follows:
 ```shortlang
 function arg1 arg2 arg3 {
