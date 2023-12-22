@@ -43,5 +43,5 @@ If you prefer the most recent version of ShortLang or a release for your specifi
 
    - Alternatively, you can also install the executable by running the following command:
       ```bash
-      cargo install --git https://github.com/ShortLang/ShortLang
+      cargo install short_lang
       ```
