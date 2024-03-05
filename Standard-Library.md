@@ -1,5 +1,3 @@
-# Standard Library Documentation
-
 Welcome to the documentation for the standard library of ShortLang. This concise yet powerful language comes equipped with a range of functions to enhance your coding experience. Below are all the built-in functions you might need.
 <br/>
 <hr>
